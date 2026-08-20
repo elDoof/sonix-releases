@@ -12,23 +12,18 @@ in a separate private repository.
 Grab the latest build from the [**Releases**](https://github.com/elDoof/sonix-releases/releases/latest)
 page. Each release attaches `Sonix.app.zip`.
 
-## First run on a new Mac
+Requires an Apple Silicon Mac (M1 or newer).
 
-Sonix is signed but **not notarized** by Apple, so the first time you open it
-macOS may say *"Sonix is damaged and can't be opened."* It is **not** damaged —
-that is just Gatekeeper blocking an app it did not download itself.
+## Install
 
-1. Unzip `Sonix.app.zip` (it expands to a `Sonix/` folder).
-2. Drag `Sonix.app` wherever you want it (e.g. your Applications folder).
-3. Double-click **"Open Sonix (first run).command"** in that folder.
-   If macOS blocks the `.command` too, right-click it → Open → Open.
-4. From then on, just double-click `Sonix.app` normally.
+1. Unzip `Sonix.app.zip`.
+2. Drag `Sonix.app` to your Applications folder.
+3. Double-click it.
 
-Manual alternative (Terminal):
-
-```bash
-xattr -cr /path/to/Sonix.app
-```
+That's it. Builds from v1.26.0 on are signed with an Apple Developer ID and
+notarized by Apple, with the notarization ticket stapled to the app — so
+Gatekeeper approves it on first launch, even offline. No "damaged" dialog, no
+right-click → Open, no Terminal command.
 
 ## Updating
 
